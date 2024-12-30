@@ -1,6 +1,6 @@
 This is a tutorial on setting up the local environment for contributing to the project. This will **not** include installation instructions. There are better sources for those.
 
-There are two main ways to setup the project. If you are planning to contribute using Git, then you'll want to clone the repository. If you are not planning to contribute with Git, then you may just download a ZIP file.
+There are two main ways to setup the project. If you are planning to contribute using Git, then you'll want to [clone the repository](https://github.com/GameCreationClubOSU/GCT2025/wiki/Getting-Started#git-clone). If you are not planning to contribute with Git, then you may just [download a ZIP file](https://github.com/GameCreationClubOSU/GCT2025/wiki/Getting-Started#zip).
 
 ***
 
