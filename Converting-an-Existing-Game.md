@@ -45,3 +45,34 @@ If your input actions overlap with existing ones, use the existing ones. The mov
 
 ## Autoloads
 Try to avoid using autoloads wherever possible, but if you need one, make sure to prepend the name of your game to the name. This is for the same reason as the input map: to avoid name conflicts. For example, if you have a chess game and an autoload that is named `ScoreTracker`, change the name to `ChessScoreTracker`.
+
+## Script Changes
+Because of the structure of the collage scene, some Godot statements can produce unexpected results. Most of these differences occur in the SceneTree, usually accessed by calling `get_tree()`. This page will just focus on what needs to be replaced. If you'd like to see the details as to _why_, see [Scripting for GCT](https://github.com/GameCreationClubOSU/GCT2025/wiki/Scripting-for-GCT#roots).
+
+In general, perform these replacements:
+
+Game root
+```gdscript
+var game_root = get_tree().root # From this
+var game_root = Coordinator.get_root(self) # To this
+```
+Scene root
+```gdscript
+var scene_root = get_tree().current_scene # From this
+var scene_root = Coordinator.get_root(self) # To this
+```
+Change scene with file path
+```gdscript
+get_tree().change_scene_to_file("res://new_scene.tscn") # From this
+Coordinator.change_scene_to_file(self, "res://new_scene.tscn") # To this
+```
+Change scene with PackedScene
+```gdscript
+get_tree().change_scene_to_packed(packed_scene) # From this
+Coordinator.change_scene_to_packed(self, packed_scene) # To this
+```
+Mouse mode
+```gdscript
+Input.mouse_mode = Input.MOUSE_MODE_CAPTURED # From this
+Coordinator.change_mouse_mode(self, Input.MOUSE_MODE_CAPTURED) # To this
+```
