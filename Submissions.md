@@ -22,7 +22,9 @@ This is the preferred way to contribute but is mostly only accessible if you hav
 1. Click "Create Pull Request"
 
 ## Google Forms
-You can submit files to the Google Form here:
-https://forms.gle/a7c83MUbKNFwsd2w8
+If you aren't using git, you can submit to a Google Form (link below) instead. If you are just submitting some assets, this is a perfectly fine method so long as you tell us where to put it. 
 
-The instructions will be included in the form. 
+If you are submitting a minigame, please be meticulous with tracking your files. Everything should be placed in your folder in the res://minigames folder. You will also likely edit res://collage/main.tscn. Placing your minigame in the collage scene will edit main.tscn. Make sure to include that too. If you have modified any other folder please let us know where and why in the description part of the form.
+
+Link to the form:
+https://forms.gle/a7c83MUbKNFwsd2w8
