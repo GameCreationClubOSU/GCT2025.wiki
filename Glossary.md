@@ -1,6 +1,6 @@
 This page will detail what all the esoteric words you may see when sifting through the wiki or documentation. Please notify the officers if there's a term that you don't recognize and think should be in here. Common classes and scenes will be in here. Refer to specific pages or documentation for details.
 
-**Coordinator**
+**Coordinator**:
 Autoload that helps to coordinate a lot of the interactions between minigames and Collage. 
 
 **Collage**:
