@@ -7,7 +7,7 @@ Make sure the following have been done before you submit anything:
 - All the scripts and scenes are saved (easiest way to ensure this is to close and reopen the editor.)
 - All assets and scripts and credited properly. If you are submitting a minigame, this should be a credits.txt file in your minigames folder.
 - There are no errors in the console when you play the game.
-- You have a credits.txt file
+- You have a credits.txt file.
 
 # Submission
 There are a few main ways to submit to the project depending on what you're submitting and what your workflow is.
