@@ -1,7 +1,7 @@
 This page will detail what all the esoteric words you may see when sifting through the wiki or documentation. Please notify the officers if there's a term that you don't recognize and think should be in here. Common classes and scenes will be in here. Refer to specific pages or documentation for details.
 
 **Coordinator**:
-Autoload that helps to coordinate a lot of the interactions between minigames and Collage. 
+<br>Autoload that helps to coordinate a lot of the interactions between minigames and Collage. 
 
 **Collage**:
 <br>The main scene with all the minigames. This is the scene that will be run for the full builds of the game.
