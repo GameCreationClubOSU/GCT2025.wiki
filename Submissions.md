@@ -2,6 +2,7 @@ The page will cover the process of submitting something for the project. If you 
 
 # Pre-submission checklist
 Make sure the following have been done before you submit anything:
+- Make sure you've read the page on [Assets and Copyright](https://github.com/GameCreationClubOSU/GCT2025/wiki/Assets-and-Copyright)
 - The game doesn't crash.
 - All the scripts and scenes are saved (easiest way to ensure this is to close and reopen the editor.)
 - All assets and scripts and credited properly. If you are submitting a minigame, this should be a credits.txt file in your minigames folder.
