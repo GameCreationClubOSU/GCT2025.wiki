@@ -1,5 +1,7 @@
 This page covers licenses, copyrights, and crediting. Read this page before submitting a pull request. 
 
+Page too long? The most important thing is that you need to have a credits.txt file in the minigames folder. See the crediting section for details. The rest of the page can be summarized as "make sure you have permission to use what you're using."
+
 We want to make sure that people are being credited properly and we're not violating copyright. 
 
 
